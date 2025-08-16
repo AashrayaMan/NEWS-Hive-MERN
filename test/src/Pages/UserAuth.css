@@ -1,0 +1,438 @@
+#user-auth-container {
+    background: url('../Images/userauthbg.png') no-repeat center center fixed;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+#blur-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px); 
+    background: rgba(0, 0, 0, 0.3); 
+}
+
+.content {
+    background-color: #fff;
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    width: 50vw;
+    min-height: 480px;
+    max-width: 100%;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.input-group {
+    text-decoration: none;
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #000000;
+    background-color: #f8f8f8;
+}
+
+.content button {
+    text-decoration: none;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.content button:hover {
+    background-color: #333;
+    cursor: pointer;
+    transform: translateY(-2px);
+}
+
+.content button:active {
+    transform: translateY(0);
+}
+
+.header-text h1, .forgot a {
+    color: #000;
+}
+
+.header-text h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.forgot a {
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.forgot a:hover {
+    color: #555;
+    text-decoration: underline;
+}
+
+.right-box {
+    padding: 40px 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.col-md-6 {
+    padding: 40px 30px;
+    transition: all 0.6s ease-in-out;
+    z-index: 1;
+}
+
+.switch-content {
+    position: absolute;
+    top: 0;
+    right: 50%;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+    transition: all 0.6s ease-in-out;
+    border-radius: 0 40px 40px 0;
+    z-index: 100;
+}
+
+.content.active .switch-content {
+    transform: translateX(100%);
+    border-radius: 40px 0 0 40px;
+}
+
+.switch {
+    background-color: #000;
+    height: 100%;
+    color: #fff;
+    position: relative;
+    left: -100%;
+    height: 100%;
+    width: 200%;
+    transform: translateX(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.content.active .switch {
+    transform: translateX(50%);
+}
+
+.switch-panel {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 30px;
+    text-align: center;
+    top: 0;
+    transition: all 0.6s ease-in-out;
+}
+
+.switch-left {
+    transform: translateX(0);
+    left: 0;
+}
+
+.switch-right {
+    right: 0;
+    transform: translateX(0);
+}
+
+.content.active .switch-left {
+    transform: translateX(0);
+}
+
+.content.active .switch-right {
+    transform: translateX(200%);
+}
+
+.logo {
+    width: 200px;
+    margin-bottom: 20px;
+    max-width: 80%;
+}
+
+/* Button in switch panel */
+.switch-panel button {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    margin-top: 20px;
+    opacity: 1;
+    visibility: visible;
+}
+
+.switch-panel button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Fix for hidden button not actually hidden */
+.hidden {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.switch-panel h1 {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.switch-panel p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Alert styling */
+.alert {
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .content {
+        width: 80vw;
+    }
+}
+
+/* Updated Mobile Responsive Styles */
+@media (max-width: 768px) {
+    .content {
+        width: 90vw;
+        min-height: 480px;
+        flex-direction: column;
+        position: relative;
+    }
+    
+    /* Change how the switch content works on mobile */
+    .switch-content {
+        position: relative;
+        display: flex;
+        width: 100%;
+        height: auto;
+        right: 0;
+        border-radius: 0;
+        margin-top: 20px;
+        order: 3; /* Place at bottom */
+    }
+    
+    .col-md-6 {
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: transform 0.6s ease-in-out, opacity 0.3s ease-in-out;
+        opacity: 0;
+        transform: translateX(100%);
+        padding: 40px 20px;
+    }
+    
+    /* Login Form */
+    .right-box {
+        opacity: 1;
+        transform: translateX(0);
+        position: relative;
+        z-index: 1;
+    }
+    
+    /* Register Form */
+    .content:not(.active) .col-md-6:first-child {
+        display: flex;
+        opacity: 0;
+        transform: translateX(100%);
+        z-index: 0;
+    }
+    
+    .content.active .col-md-6:first-child {
+        display: flex;
+        opacity: 1;
+        transform: translateX(0);
+        z-index: 2;
+    }
+    
+    .content.active .right-box {
+        opacity: 0;
+        transform: translateX(-100%);
+        z-index: 0;
+    }
+    
+    /* Mobile switch panel styling */
+    .switch {
+        background-color: #000;
+        left: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        height: auto;
+        padding: 15px 0;
+        border-radius: 0 0 40px 40px;
+    }
+    
+    .switch-panel {
+        position: relative;
+        width: 50%;
+        height: auto;
+        padding: 10px;
+    }
+    
+    .switch-panel h1 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+    
+    .switch-panel p {
+        font-size: 12px;
+        margin-bottom: 10px;
+        display: none; /* Hide on mobile to save space */
+    }
+    
+    .switch-panel .logo {
+        width: 100px;
+        margin-bottom: 5px;
+        display: none; /* Hide on mobile to save space */
+    }
+    
+    .switch-panel button {
+        padding: 8px 15px;
+        font-size: 14px;
+        margin-top: 0;
+    }
+    
+    /* Tabs for mobile navigation */
+    .mobile-tabs {
+        display: flex;
+        width: 100%;
+        background-color: #000;
+        border-radius: 40px 40px 0 0;
+    }
+    
+    .mobile-tab {
+        flex: 1;
+        text-align: center;
+        padding: 15px;
+        color: #fff;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    
+    .mobile-tab.active {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+    
+    /* Form adjustments for smaller screens */
+    form {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* Animation for transitions */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.verify-container {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Enhance form styles */
+form {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Button link styles */
+.btn-link {
+    background: none;
+    border: none;
+    color: #007bff;
+    padding: 5px;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: normal;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.btn-link:hover {
+    color: #0056b3;
+    background: none;
+    text-decoration: none;
+    transform: none;
+}
+
+/* Specific color fix for mobile */
+@media (max-width: 768px) {
+    .btn-link {
+        color: #007bff;
+    }
+    
+    /* Add mobile toggle buttons at the bottom */
+    .mobile-switch-buttons {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    
+    .mobile-switch-button {
+        background-color: #000;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        margin: 0 5px;
+        border-radius: 5px;
+        font-weight: 600;
+    }
+}

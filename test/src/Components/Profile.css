@@ -1,0 +1,444 @@
+/* Profile.css */
+.instagram-profile-container {
+    max-width: 935px;
+    margin: 0 300px;
+    padding: 30px 35px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #555;
+}
+
+/* Profile Header Section */
+.profile-header {
+    display: flex;
+    margin-bottom: 44px;
+}
+
+.profile-picture {
+    margin-right: 30px;
+    flex-shrink: 0;
+}
+
+.avatar-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #4b76b8;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    font-weight: 500;
+    border: 1px solid #dbdbdb;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.profile-username {
+    font-size: 28px;
+    font-weight: 300;
+    margin-bottom: 12px;
+    color: #262626;
+}
+
+.user-stats {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.stat-item {
+    margin-right: 40px;
+    font-size: 16px;
+}
+
+.stat-number {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.stat-label {
+    color: #262626;
+}
+
+.edit-profile-btn {
+    align-self: flex-start;
+    background: transparent;
+    border: 1px solid #dbdbdb;
+    color: #262626;
+    border-radius: 4px;
+    font-weight: 600;
+    padding: 5px 9px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.edit-profile-btn:hover {
+    background-color: #fafafa;
+}
+
+/* Bio Section */
+.bio-section {
+    margin-bottom: 20px;
+}
+
+.joined-date {
+    font-weight: 600;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.bio-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+    color: #262626;
+    word-wrap: break-word;          
+    overflow-wrap: break-word;      
+    white-space: pre-wrap;
+}
+
+/* Content Tabs */
+.content-tabs {
+    display: flex;
+    border-top: 1px solid #dbdbdb;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 52px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #8e8e8e;
+    cursor: pointer;
+    margin: 0 20px;
+}
+
+.tab.active {
+    color: #262626;
+    border-top: 1px solid #262626;
+    margin-top: -1px;
+}
+
+/* Content Grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(/*3,*/ 1fr);
+    gap: 28px;
+}
+
+.grid-item {
+    aspect-ratio: 1/1;
+    position: relative;
+}
+
+.article-thumbnail {
+    width: 100%;
+    height: 100%;
+    background-color: #fafafa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8e8e8e;
+    border: 1px solid #dbdbdb;
+}
+
+.placeholder-thumbnail {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Tab styling */
+/* .content-tabs {
+    display: flex;
+    border-bottom: 1px solid #dbdbdb;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 15px 0;
+    margin-right: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    color: #8e8e8e;
+    position: relative;
+}
+
+.tab:hover {
+    color: #262626;
+}
+
+.tab.active {
+    color: #262626;
+}
+
+.tab.active::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #262626;
+} */
+
+/* Comments list styling */
+/* Add these styles to your existing Profile.css file */
+
+/* Comments list styling - minimalist version */
+.comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    
+}
+
+.comment-item {
+    padding: 16px;
+    border-bottom: 1px solid #efefef;
+    background-color: #fff;
+    transition: background-color 0.2s ease;
+}
+
+.comment-item:hover {
+    background-color: #fafafa;
+}
+
+.comment-item h3 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #262626;
+}
+
+.comment-item p {
+    margin: 0 0 8px 0;
+    color: #262626;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.comment-date {
+    font-size: 12px;
+    color: #8e8e8e;
+    display: block;
+}
+
+.no-comments {
+    text-align: center;
+    padding: 30px 0;
+    color: #8e8e8e;
+    font-size: 14px;
+}
+
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.delete-comment-btn {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: background-color 0.2s;
+}
+
+.delete-comment-btn:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+.delete-comment-btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 735px) {
+    .profile-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-picture {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .user-stats {
+        justify-content: center;
+    }
+
+    .edit-profile-btn {
+        align-self: center;
+    }
+    
+    .content-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3px;
+    }
+}
+
+@media (max-width: 400px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Add these styles to your Profile.css file */
+
+.comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.comment-item {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    padding: 16px;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
+
+.article-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.article-title {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.article-title:hover {
+    color: #187;
+    text-decoration: underline;
+}
+
+.article-source {
+    display: flex;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.source-name {
+    font-weight: 500;
+}
+
+.publish-date {
+    margin-left: 4px;
+}
+
+.comment-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.comment-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.comment-date {
+    font-size: 12px;
+    color: #888;
+}
+
+.read-article-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    padding: 6px 12px;
+    background-color: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.read-article-btn:hover {
+    background-color: #eee;
+}
+
+.delete-comment-btn {
+    background-color: transparent;
+    color: #999;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0 8px;
+    transition: color 0.2s;
+}
+
+
+.favicon {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+}
+
+.no-comments {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+.no-content-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    color: #888;
+}
